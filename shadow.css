@@ -1,0 +1,29 @@
+.box-shadow {
+
+background-color: #1dc400;
+width: 300px;
+    margin: 100px;
+    box-shadow: 20px 20px 110px black;
+
+}
+#header{
+
+    color: white;
+    background-color: #1dc400;
+
+    height: 1300px;
+    width: 1100px;
+    background-image:url(image/Amio\ \(1\).png);
+    background-size:cover;
+    background-position:center;
+    height: 1200px;
+}
+#header h1{
+ text-align: center;
+padding-top: 50px;
+}
+#nav{
+    color: black;
+    background-color: white;
+
+}
